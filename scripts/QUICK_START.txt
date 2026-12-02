@@ -1,0 +1,11 @@
+﻿ClipBerry 1.0.0 for Windows 10/11 x64
+
+Extract everything and open ClipBerry.exe. Keep the companion runtime folder.
+Choose Enable capture and confirm to start recording future clipboard copies.
+Ctrl+Alt+V opens the picker. Use arrows, Enter to copy, or Escape to dismiss.
+Use the tray menu to pause, enter private mode, open Settings or Exit.
+
+Local data is unencrypted at %LOCALAPPDATA%\ClipBerry. Filters can miss secrets.
+Backup exports can contain private clips. The executable is unsigned.
+To uninstall, disable startup in Settings, exit and remove the extracted folder.
+Remove the local data directory separately if you also want to delete records.
